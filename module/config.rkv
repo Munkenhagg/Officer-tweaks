@@ -1,0 +1,10 @@
+# Raw key value comfiguration - officer tweaks
+
+# Microvolts to frequencys
+FREQ24_VOLTAGE 1260000
+FREQ23_VOLTAGE 1245000
+FREQ22_VOLTAGE 1155000
+
+
+# Thermals millidegrees celcius
+FIRST_THERMAL_PASSIVE_THROTTLE_POINT 80000
