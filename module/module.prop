@@ -1,0 +1,6 @@
+id=officer-tweaks
+name=Officer tweaks
+version=v0.0.1
+versionCode=1
+author=Munkenhagg
+description=Performance and thermal tweaks for exynos 982x based devices
