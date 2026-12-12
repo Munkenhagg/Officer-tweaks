@@ -3,11 +3,18 @@
 <head>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Officer-tweaks Manager</title>
+	<link rel="stylesheet" href="style.css">
 </head>
 <body>
 	<h1> Officer-tweaks Manager </h1>
-	<p id=prime_core_governor> PRIME core governor: ----- </p>
-	<p id=prime_core_oc> PRIME core overclock detected: ----- <p>
+	<div class="center-info-elements">
+		<span class="outline-box">PRIME cluster governor </span>
+		<span class="outline-box" id="prime_cluster_governor">-----</span>
+	</div>
+	<div class="center-info-elements">
+		<span class="outline-box">PRIME cluster overclock detected </span>
+		<span class="outline-box" id=prime_cluster_oc_detected>-----</span>
+	</div>
 	<script type="module" src=app.js></script>
 </body>
 </html>

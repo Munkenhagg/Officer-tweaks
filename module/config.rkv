@@ -1,6 +1,6 @@
 # Raw key value comfiguration - officer tweaks
 
-# Microvolts to frequencys
+# Microvolts to frequencies
 FREQ24_VOLTAGE 1260000
 FREQ23_VOLTAGE 1245000
 FREQ22_VOLTAGE 1155000

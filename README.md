@@ -4,6 +4,8 @@
 
 ## REQUIREMENTS
 
+- **KernelSU, or a fork of it**
+
 For undervolt for top frequencies, you will need a kernel that unlocks the 3 top, normally locked frequencies
 
 To make sure thermal limits are writable at runtime on your version, try writing to `/sys/class/thermal/thermal_zone0/trip_point_1_temp`
