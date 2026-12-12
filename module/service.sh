@@ -12,8 +12,4 @@ else
 	return 1 2>/dev/null || exit 1
 fi;
 
-echo "++COOLING_ACTIVATION_POINT++" > /sys/class/thermal/thermal_zone0/trip_point_0_temp
-echo "++FIRST_THERMAL_PASSIVE_THROTTLE_POINT++" > /sys/class/thermal/thermal_zone0/trip_point_1_temp
-echo "++EXTRA_THROTTLE_POINT++" > /sys/class/thermal/thermal_zone0/trip_point_2_temp
-
 echo "1" > "$MODDIR/voltage_crash"
