@@ -6,7 +6,7 @@ async function refresh_all() {
 	prime_cluster_gov.textContent = value.trim();
 
 
-	const prime_cluster_oc = document.getElementById("prime_cluster_oc_detected");
+	const prime_cluster_oc = document.getElementById("prime_cluster_overclock_detected");
 	value = await backend.get_refreshed_value(prime_cluster_oc.id);
 	prime_cluster_oc.textContent = value.toString();
 }

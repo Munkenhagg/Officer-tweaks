@@ -1,12 +1,17 @@
 # Raw key value comfiguration - officer tweaks
 
 # Microvolts to frequencies
+
 FREQ24_VOLTAGE 1280000
 FREQ23_VOLTAGE 1260000
 FREQ22_VOLTAGE 1155000
 
 
 # Thermals millidegrees celcius
+
+# 0 = off 1 = on
+ENABLE_THERMAL_TWEAKING 0
+
 COOLING_ACTIVATION_POINT 20000
 FIRST_THERMAL_THROTTLE_POINT 80000
 EXTRA_THROTTLE_POINT 80000
